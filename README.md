@@ -38,6 +38,9 @@ Looking for full-time roles from **March 2027** in audio signal processing, audi
 
 ## 🚀 Projects
 
+**[Real-Time Audio DSP in C++](https://github.com/jkavya0/realtime-audio-dsp)**
+Block-based real-time audio processing: STFT Wiener noise reduction, NLMS acoustic echo cancellation with double-talk detection, and biquad/FIR filter design. Unit tests and CI on Linux, macOS and Windows. C++17 · CMake · CTest
+
 **[Neural Audio Denoising](https://github.com/jkavya0/neural-audio-denoising)** *(in progress)*
 Speech enhancement with STFT-based spectral masking: CNN in PyTorch, ONNX export and C++ inference. Python · PyTorch · ONNX · C++
 
