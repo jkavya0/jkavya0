@@ -1,61 +1,51 @@
 # Hi, I'm Kavya Jayaramaiah 👋
 
-### Signal Processing Engineer | DSP | Audio & Multimedia Systems | C/C++ | Python
+### Audio Signal Processing | 3GPP IVAS Codec @ Fraunhofer IIS | C | Python | DSP
 
-M.Sc. Computational Engineering student at **FAU Erlangen-Nürnberg**, with an expected graduation in February 2027.
+I work on the **3GPP IVAS immersive audio codec** at **Fraunhofer IIS** and I'm writing my Master's thesis there on binaural rendering for spatial audio.
+M.Sc. Computational Engineering (Digital Signal Processing) at **FAU Erlangen-Nürnberg**, graduating 03/2027.
 
-Currently working as a **Working Student at Fraunhofer IIS**, contributing to audio codec development and digital signal processing.
-
-I am interested in developing efficient engineering solutions across digital signal processing, audio systems, wireless communications, and embedded software.
-
----
-
-## 💼 Professional Experience
-
-**Working Student – Audio Codec Development | Fraunhofer IIS**
-
-- Working on audio codec development and signal processing.
-- Implementing and debugging DSP algorithms using C.
-- Exploring Higher-Order Ambisonics and immersive audio rendering.
-- Working with codec architecture and signal processing pipelines.
+Looking for full-time roles from **March 2027** in audio signal processing, audio/embedded software and system integration.
 
 ---
 
-## 🎓 Master's Thesis (in progress)
+## 💼 Experience
 
-**Combine Object and Ambisonics Rendering in 3GPP IVAS**
-FAU Erlangen-Nürnberg, in cooperation with Fraunhofer IIS
+**Student Research Assistant – Fraunhofer IIS, Erlangen** (08/2025 – present)
 
-Investigating unified Higher-Order Ambisonics (HOA) binaural rendering of
-audio objects combined with Ambisonics scenes (OSBA) in the 3GPP IVAS codec,
-with a focus on rendering complexity and computational efficiency.
-Implementation in C.
+- Develop and maintain the 3GPP IVAS codec in C, across object-based and scene-based audio and the decoder rendering chain
+- Implement and debug fixed-point signal processing code (BASOP, Q-format scaling, overflow and saturation handling), verified against floating-point reference code
+- Work on spatial audio: Ambisonics encoding and binaural rendering with HRTF-based fast convolution
+- Run AFL++ fuzz testing on the decoder and debug failures with GDB
+- Built an LLM-based multi-agent pipeline (Python, LangGraph) that flags floating-point vs. fixed-point porting bugs
 
-## 🚀 Featured Projects
+**Programmer Analyst – Cognizant, Bengaluru** (10/2021 – 08/2023)
 
-**Digital Signal Processing – DSPCore**
+- Built and supported production IVR and call-routing voice systems (Genesys) for banking clients, from requirements through deployment
 
-Implementing fundamental DSP concepts and algorithms using Python, NumPy, SciPy and Matplotlib.
+---
 
-[View Repository](https://github.com/jkavya0/DSPCore)
+## 🎓 Master's Thesis
 
-**Digital RF Signal Simulation and Modulation Analysis**
+**Combine Object and Ambisonics Rendering in 3GPP IVAS** – Fraunhofer IIS (09/2026 – 03/2027)
 
-Simulation of digital communication systems using Python and GNU Radio, including modulation, AWGN, matched filtering and BER analysis.
+- Extended the IVAS binaural renderer to render audio objects and Ambisonics scenes together in one spatial processing path, implemented in C
+- Reduced computational complexity by about 10% (WMOPS) compared with the original object renderer
+- Extended rendering to higher Ambisonics orders with new HRTF tables
+- Evaluated quality vs. complexity with MUSHRA listening tests
 
-[View Repository](https://github.com/jkavya0/rf-signal-analysis)
+---
 
-**Deep Learning Implementations**
+## 🚀 Projects
 
-Exploring neural network architectures, deep learning fundamentals and practical implementations using Python and PyTorch.
+**[Neural Audio Denoising](https://github.com/jkavya0/neural-audio-denoising)** *(in progress)*
+Speech enhancement with STFT-based spectral masking: CNN in PyTorch, ONNX export and C++ inference. Python · PyTorch · ONNX · C++
 
-[View Repository](https://github.com/jkavya0/DeepLearning)
+**[Digital RF Signal Simulation and Modulation Analysis](https://github.com/jkavya0/rf-signal-analysis)**
+BPSK, QPSK, 8-PSK and 16-QAM simulation with AWGN channel, matched filtering and BER analysis, plus GNU Radio flowgraphs. Python · NumPy · GNU Radio · pytest
 
-**Engineering Optimization**
-
-Implementation of numerical optimization algorithms, including Newton methods, Conjugate Gradient and BFGS.
-
-[View Repository](https://github.com/jkavya0/Optimization-For-Engineering)
+**[DSPCore](https://github.com/jkavya0/DSPCore)**
+Core DSP concepts implemented from scratch: sampling and aliasing, convolution, DFT/FFT/STFT, FIR and IIR filter design. Python · NumPy · SciPy
 
 ---
 
@@ -63,30 +53,22 @@ Implementation of numerical optimization algorithms, including Newton methods, C
 
 | Category | Technologies |
 |---|---|
-| Programming | C, C++, Python, MATLAB |
-| Signal Processing | DSP, FFT, FIR/IIR, Adaptive Filtering |
-| Audio Engineering | Audio Codecs, Ambisonics, Binaural Rendering |
-| Communication Systems | GNU Radio, Digital Modulation, BER Analysis |
+| Programming | C, C++, Python, MATLAB / Octave |
+| Audio & DSP | Audio codecs (3GPP IVAS), spatial audio, binaural rendering, fixed-point DSP, FFT, FIR/IIR filters |
+| Testing & Debugging | AFL++ fuzzing, GDB, reference-based validation, unit and regression testing |
+| Communications | Digital modulation (PSK, QAM), matched filtering, BER analysis, GNU Radio |
 | Libraries | NumPy, SciPy, Matplotlib, PyTorch |
-| Tools | Linux, Git, CMake, FFmpeg |
+| Tools | Linux, Git / GitLab, CMake |
 
 ---
 
 ## 🎓 Education
 
-**M.Sc. Computational Engineering**  
-Friedrich-Alexander University Erlangen-Nürnberg (FAU), Germany  
-Expected Graduation: February 2027
-
-**B.E. Electronics and Communication Engineering**
+**M.Sc. Computational Engineering (Digital Signal Processing)** – FAU Erlangen-Nürnberg, 10/2023 – 03/2027
+**B.E. Electronics and Communication Engineering** – VTU, India, 2017 – 2021
 
 ---
 
-## 📫 Connect With Me
+## 📫 Contact
 
-- GitHub: [@jkavya0](https://github.com/jkavya0)
 - LinkedIn: [Kavya Jayaramaiah](https://www.linkedin.com/in/kavya-jayaramaiah-b91aa4196/)
-
----
-
-*Building signal processing and engineering solutions through algorithms, software and practical implementation.*
