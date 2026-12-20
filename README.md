@@ -1,77 +1,96 @@
-# Hi, I'm Kavya Jayaramaiah 👋
+# Hi, I'm Kavya Jayaramaiah
 
-### Audio Signal Processing | 3GPP IVAS Codec @ Fraunhofer IIS | C | Python | DSP
+### Audio Signal Processing | 3GPP IVAS Codec @ Fraunhofer IIS | C | C++ | Python | DSP
 
-I work on the **3GPP IVAS immersive audio codec** at **Fraunhofer IIS** and I'm writing my Master's thesis there on binaural rendering for spatial audio.
-M.Sc. Computational Engineering (Digital Signal Processing) at **FAU Erlangen-Nürnberg**, graduating 03/2027.
+I work on the 3GPP IVAS immersive audio codec at Fraunhofer IIS in Erlangen, and I'm writing my
+Master's thesis there on binaural rendering for spatial audio. I study Computational Engineering
+with a focus on Digital Signal Processing at FAU Erlangen-Nürnberg and graduate in March 2027.
 
-Looking for full-time roles from **March 2027** in audio signal processing, audio/embedded software and system integration.
+Most of my work is real-time audio in C: codec signal processing, fixed-point implementation,
+spatial rendering and testing. In my own projects I also work with C++ and with machine learning
+for audio.
+
+I'm looking for a full-time position from March 2027 in audio signal processing, audio or
+embedded software, or system integration.
 
 ---
 
-## 💼 Experience
+## Experience
 
-**Student Research Assistant – Fraunhofer IIS, Erlangen** (08/2025 – present)
+**Student Research Assistant, Fraunhofer IIS, Erlangen** (08/2025 – present)
 
-- Develop and maintain the 3GPP IVAS codec in C, across object-based and scene-based audio and the decoder rendering chain
-- Implement and debug fixed-point signal processing code (BASOP, Q-format scaling, overflow and saturation handling), verified against floating-point reference code
+- Develop and maintain the 3GPP IVAS codec in C, in object-based and scene-based audio and the decoder rendering chain
+- Implement and debug fixed-point signal processing code (BASOP, Q-format scaling, overflow and saturation handling) and verify it against the floating-point reference
 - Work on spatial audio: Ambisonics encoding and binaural rendering with HRTF-based fast convolution
-- Run AFL++ fuzz testing on the decoder and debug failures with GDB
-- Built an LLM-based multi-agent pipeline (Python, LangGraph) that flags floating-point vs. fixed-point porting bugs
+- Run AFL++ fuzz testing on the decoder and debug the failures with GDB
+- Built a multi-agent pipeline with an LLM (Python, LangGraph) that flags porting bugs between the floating-point and fixed-point code
 
-**Programmer Analyst – Cognizant, Bengaluru** (10/2021 – 08/2023)
+**Programmer Analyst, Cognizant, Bengaluru** (10/2021 – 08/2023)
 
-- Built and supported production IVR and call-routing voice systems (Genesys) for banking clients, from requirements through deployment
-
----
-
-## 🎓 Master's Thesis
-
-**Combine Object and Ambisonics Rendering in 3GPP IVAS** – Fraunhofer IIS (09/2026 – 03/2027)
-
-- Extended the IVAS binaural renderer to render audio objects and Ambisonics scenes together in one spatial processing path, implemented in C
-- Reduced computational complexity by about 10% (WMOPS) compared with the original object renderer
-- Extended rendering to higher Ambisonics orders with new HRTF tables
-- Evaluated quality vs. complexity with MUSHRA listening tests
+- Built and supported production IVR and call-routing voice systems (Genesys) for banking clients, from requirements to deployment
 
 ---
 
-## 🚀 Projects
+## Master's Thesis
 
-**[Real-Time Audio DSP in C++](https://github.com/jkavya0/realtime-audio-dsp)**
-Block-based real-time audio processing: STFT Wiener noise reduction, NLMS acoustic echo cancellation with double-talk detection, and biquad/FIR filter design. Unit tests and CI on Linux, macOS and Windows. C++17 · CMake · CTest
+**Combine Object and Ambisonics Rendering in 3GPP IVAS**, Fraunhofer IIS (09/2026 – 03/2027)
+
+- Extending the IVAS binaural renderer so that audio objects and Ambisonics scenes are rendered together in one spatial processing path, implemented in C
+- Reduced the computational complexity by about 10 % (WMOPS) compared with the original object renderer
+- Extended the rendering to higher Ambisonics orders with new HRTF tables
+- Evaluating quality against complexity with MUSHRA listening tests
+
+---
+
+## Projects
 
 **[Real-Time Neural Speech Denoising](https://github.com/jkavya0/neural-audio-denoising)**
-Causal GRU spectral mask model trained on VoiceBank+DEMAND (PESQ 1.97 → 2.68, STOI 0.921 → 0.935), exported to ONNX and run frame by frame in C++ with ONNX Runtime at 0.5 % CPU and 32 ms latency. Python · PyTorch · ONNX Runtime · C++
+A small recurrent network that removes background noise from speech, running frame by frame in C++.
+My first version used a CNN, which needed the whole recording and only matched a classical Wiener
+filter. I redesigned it as a causal GRU, which improves PESQ from 1.97 to 2.68 and STOI from 0.921
+to 0.935 on VoiceBank+DEMAND. The model is exported to ONNX and runs in C++ with ONNX Runtime at
+about 0.5 % CPU and 32 ms latency.
+*Python, PyTorch, ONNX Runtime, C++*
+
+**[Real-Time Audio DSP in C++](https://github.com/jkavya0/realtime-audio-dsp)**
+A library of classical audio algorithms written from scratch for block-based real-time processing:
+biquad and FIR filters, Wiener noise reduction in the STFT domain, and acoustic echo cancellation
+with an NLMS adaptive filter and double-talk detection. The echo canceller removes about 27 dB of
+echo at around 1 % CPU. Tested on Linux, macOS and Windows.
+*C++17, CMake*
 
 **[Digital RF Signal Simulation and Modulation Analysis](https://github.com/jkavya0/rf-signal-analysis)**
-BPSK, QPSK, 8-PSK and 16-QAM simulation with AWGN channel, matched filtering and BER analysis, plus GNU Radio flowgraphs. Python · NumPy · GNU Radio · pytest
+Simulation of BPSK, QPSK, 8-PSK and 16-QAM over an AWGN channel with matched filtering and
+bit-error-rate analysis, plus GNU Radio flowgraphs.
+*Python, NumPy, GNU Radio*
 
 **[DSPCore](https://github.com/jkavya0/DSPCore)**
-Core DSP concepts implemented from scratch: sampling and aliasing, convolution, DFT/FFT/STFT, FIR and IIR filter design. Python · NumPy · SciPy
+Signal processing fundamentals implemented from scratch: sampling and aliasing, convolution,
+DFT, FFT and STFT, and FIR and IIR filter design.
+*Python, NumPy, SciPy*
 
 ---
 
-## 🛠️ Technical Skills
+## Technical Skills
 
-| Category | Technologies |
+| Area | Skills |
 |---|---|
 | Programming | C, C++, Python, MATLAB / Octave |
-| Audio & DSP | Audio codecs (3GPP IVAS), spatial audio, binaural rendering, fixed-point DSP, FFT, FIR/IIR filters |
-| Testing & Debugging | AFL++ fuzzing, GDB, reference-based validation, unit and regression testing |
+| Audio and DSP | Audio codecs (3GPP IVAS), spatial audio, binaural rendering, fixed-point DSP, FFT/STFT, FIR/IIR filters, adaptive filters |
+| Machine learning | PyTorch, recurrent and convolutional networks, ONNX Runtime |
+| Testing and debugging | AFL++ fuzzing, GDB, reference-based validation, unit and regression testing |
 | Communications | Digital modulation (PSK, QAM), matched filtering, BER analysis, GNU Radio |
-| Libraries | NumPy, SciPy, Matplotlib, PyTorch |
-| Tools | Linux, Git / GitLab, CMake |
+| Tools | Linux, Git, GitLab, CMake |
 
 ---
 
-## 🎓 Education
+## Education
 
-**M.Sc. Computational Engineering (Digital Signal Processing)** – FAU Erlangen-Nürnberg, 10/2023 – 03/2027
-**B.E. Electronics and Communication Engineering** – VTU, India, 2017 – 2021
+**M.Sc. Computational Engineering (Digital Signal Processing)**, FAU Erlangen-Nürnberg, 10/2023 – 03/2027
+**B.E. Electronics and Communication Engineering**, VTU, India, 2017 – 2021
 
 ---
 
-## 📫 Contact
+## Contact
 
-- LinkedIn: [Kavya Jayaramaiah](https://www.linkedin.com/in/kavya-jayaramaiah-b91aa4196/)
+LinkedIn: [Kavya Jayaramaiah](https://www.linkedin.com/in/kavya-jayaramaiah-b91aa4196/)
