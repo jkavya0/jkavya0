@@ -41,8 +41,8 @@ Looking for full-time roles from **March 2027** in audio signal processing, audi
 **[Real-Time Audio DSP in C++](https://github.com/jkavya0/realtime-audio-dsp)**
 Block-based real-time audio processing: STFT Wiener noise reduction, NLMS acoustic echo cancellation with double-talk detection, and biquad/FIR filter design. Unit tests and CI on Linux, macOS and Windows. C++17 · CMake · CTest
 
-**[Neural Audio Denoising](https://github.com/jkavya0/neural-audio-denoising)** *(in progress)*
-Speech enhancement with STFT-based spectral masking: CNN in PyTorch, ONNX export and C++ inference. Python · PyTorch · ONNX · C++
+**[Real-Time Neural Speech Denoising](https://github.com/jkavya0/neural-audio-denoising)**
+Causal GRU spectral mask model trained on VoiceBank+DEMAND (PESQ 1.97 → 2.68, STOI 0.921 → 0.935), exported to ONNX and run frame by frame in C++ with ONNX Runtime at 0.5 % CPU and 32 ms latency. Python · PyTorch · ONNX Runtime · C++
 
 **[Digital RF Signal Simulation and Modulation Analysis](https://github.com/jkavya0/rf-signal-analysis)**
 BPSK, QPSK, 8-PSK and 16-QAM simulation with AWGN channel, matched filtering and BER analysis, plus GNU Radio flowgraphs. Python · NumPy · GNU Radio · pytest
