@@ -44,29 +44,29 @@ embedded software, or system integration.
 
 ## Projects
 
-**[Real-Time Neural Speech Denoising](https://github.com/jkavya0/neural-audio-denoising)**
+**[Real-Time Neural Speech Denoising](https://github.com/jkavya0/neural-audio-denoising)**  
 A small recurrent network that removes background noise from speech, running frame by frame in C++.
 My first version used a CNN, which needed the whole recording and only matched a classical Wiener
 filter. I redesigned it as a causal GRU, which improves PESQ from 1.97 to 2.68 and STOI from 0.921
 to 0.935 on VoiceBank+DEMAND. The model is exported to ONNX and runs in C++ with ONNX Runtime at
-about 0.5 % CPU and 32 ms latency.
+about 0.5 % CPU and 32 ms latency.  
 *Python, PyTorch, ONNX Runtime, C++*
 
-**[Real-Time Audio DSP in C++](https://github.com/jkavya0/realtime-audio-dsp)**
+**[Real-Time Audio DSP in C++](https://github.com/jkavya0/realtime-audio-dsp)**  
 A library of classical audio algorithms written from scratch for block-based real-time processing:
 biquad and FIR filters, Wiener noise reduction in the STFT domain, and acoustic echo cancellation
 with an NLMS adaptive filter and double-talk detection. The echo canceller removes about 27 dB of
-echo at around 1 % CPU. Tested on Linux, macOS and Windows.
+echo at around 1 % CPU. Tested on Linux, macOS and Windows.  
 *C++17, CMake*
 
-**[Digital RF Signal Simulation and Modulation Analysis](https://github.com/jkavya0/rf-signal-analysis)**
+**[Digital RF Signal Simulation and Modulation Analysis](https://github.com/jkavya0/rf-signal-analysis)**  
 Simulation of BPSK, QPSK, 8-PSK and 16-QAM over an AWGN channel with matched filtering and
-bit-error-rate analysis, plus GNU Radio flowgraphs.
+bit-error-rate analysis, plus GNU Radio flowgraphs.  
 *Python, NumPy, GNU Radio*
 
-**[DSPCore](https://github.com/jkavya0/DSPCore)**
+**[DSPCore](https://github.com/jkavya0/DSPCore)**  
 Signal processing fundamentals implemented from scratch: sampling and aliasing, convolution,
-DFT, FFT and STFT, and FIR and IIR filter design.
+DFT, FFT and STFT, and FIR and IIR filter design.  
 *Python, NumPy, SciPy*
 
 ---
@@ -86,7 +86,7 @@ DFT, FFT and STFT, and FIR and IIR filter design.
 
 ## Education
 
-**M.Sc. Computational Engineering (Digital Signal Processing)**, FAU Erlangen-Nürnberg, 10/2023 – 03/2027
+**M.Sc. Computational Engineering (Digital Signal Processing)**, FAU Erlangen-Nürnberg, 10/2023 – 03/2027  
 **B.E. Electronics and Communication Engineering**, VTU, India, 2017 – 2021
 
 ---
