@@ -60,13 +60,14 @@ echo at around 1 % CPU. Tested on Linux, macOS and Windows.
 *C++17, CMake*
 
 **[Digital RF Signal Simulation and Modulation Analysis](https://github.com/jkavya0/rf-signal-analysis)**  
-Simulation of BPSK, QPSK, 8-PSK and 16-QAM over an AWGN channel with matched filtering and
-bit-error-rate analysis, plus GNU Radio flowgraphs.  
+BPSK, QPSK and 8-PSK over an AWGN channel in Python with bit-error-rate analysis, and QPSK and
+16-QAM links in GNU Radio with root-raised-cosine pulse shaping, matched filtering and symbol
+timing recovery.  
 *Python, NumPy, GNU Radio*
 
 **[DSPCore](https://github.com/jkavya0/DSPCore)**  
-Signal processing fundamentals implemented from scratch: sampling and aliasing, convolution,
-DFT, FFT and STFT, and FIR and IIR filter design.  
+Signal processing fundamentals in Python: sampling, aliasing and quantization, LTI systems and
+convolution, DFT, DTFT and STFT, spectral leakage and windows, and FIR and IIR filter design.  
 *Python, NumPy, SciPy*
 
 ---
