@@ -94,4 +94,5 @@ convolution, DFT, DTFT and STFT, spectral leakage and windows, and FIR and IIR f
 
 ## Contact
 
+Portfolio: [jkavya0.github.io](https://jkavya0.github.io)  
 LinkedIn: [Kavya Jayaramaiah](https://www.linkedin.com/in/kavya-jayaramaiah-b91aa4196/)
