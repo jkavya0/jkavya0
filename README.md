@@ -1,17 +1,17 @@
 # Hi, I'm Kavya Jayaramaiah
 
-### Audio Signal Processing | 3GPP IVAS Codec @ Fraunhofer IIS | C | C++ | Python | DSP
+### Signal Processing for Audio and Radio | 3GPP IVAS Codec @ Fraunhofer IIS | C | C++ | Python | DSP
 
 I work on the 3GPP IVAS immersive audio codec at Fraunhofer IIS in Erlangen, and I'm writing my
 Master's thesis there on binaural rendering for spatial audio. I study Computational Engineering
 with a focus on Digital Signal Processing at FAU Erlangen-Nürnberg and graduate in March 2027.
 
 Most of my work is real-time audio in C: codec signal processing, fixed-point implementation,
-spatial rendering and testing. In my own projects I also work with C++ and with machine learning
-for audio.
+spatial rendering and testing. In my own projects I also work with C++, machine learning for
+audio, and radio signals. At the moment I'm learning radar signal processing.
 
-I'm looking for a full-time position from March 2027 in audio signal processing, audio or
-embedded software, or system integration.
+I'm looking for a full-time position from March 2027 in signal processing for audio, radar or
+wireless systems, or in embedded software.
 
 ---
 
@@ -59,6 +59,13 @@ with an NLMS adaptive filter and double-talk detection. The echo canceller remov
 echo at around 1 % CPU. Tested on Linux, macOS and Windows.  
 *C++17, CMake*
 
+**[FMCW Radar Simulation with a Kalman Filter](https://github.com/jkavya0/fmcw-radar-simulation)**  
+A small learning project to understand how a radar finds a drone and follows it. I simulate a
+77 GHz FMCW radar, measure distance and speed with two FFTs (range-Doppler map) and track the drone
+with a Kalman filter. In the simulation, the filter reduces the distance error from 0.28 m to
+0.03 m.  
+*Python, NumPy*
+
 **[Digital RF Signal Simulation and Modulation Analysis](https://github.com/jkavya0/rf-signal-analysis)**  
 BPSK, QPSK and 8-PSK over an AWGN channel in Python with bit-error-rate analysis, and QPSK and
 16-QAM links in GNU Radio with root-raised-cosine pulse shaping, matched filtering and symbol
@@ -80,7 +87,7 @@ convolution, DFT, DTFT and STFT, spectral leakage and windows, and FIR and IIR f
 | Audio and DSP | Audio codecs (3GPP IVAS), spatial audio, binaural rendering, fixed-point DSP, FFT/STFT, FIR/IIR filters, adaptive filters |
 | Machine learning | PyTorch, recurrent and convolutional networks, ONNX Runtime |
 | Testing and debugging | AFL++ fuzzing, GDB, reference-based validation, unit and regression testing |
-| Communications | Digital modulation (PSK, QAM), matched filtering, BER analysis, GNU Radio |
+| Radar and communications | FMCW radar basics, range-Doppler processing, Kalman filter, digital modulation (PSK, QAM), matched filtering, BER analysis, GNU Radio |
 | Tools | Linux, Git, GitLab, CMake |
 
 ---
